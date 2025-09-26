@@ -1,0 +1,18 @@
+# Accelerate配置文件
+# 运行: accelerate config 生成，或直接使用此配置
+
+compute_environment: LOCAL_MACHINE
+distributed_type: 'NO'  # 单GPU训练
+downcast_bf16: 'no'
+gpu_ids: 'all'
+machine_rank: 0
+main_training_function: main
+mixed_precision: fp16  # 使用FP16混合精度
+num_machines: 1
+num_processes: 1
+rdzv_backend: static
+same_network: true
+tpu_env: []
+tpu_use_cluster: false
+tpu_use_sudo: false
+use_cpu: false
